@@ -3,7 +3,7 @@
 ## Run
 1. Create the database: CREATE DATABASE studentdb;
 2. Set your MySQL password in application.properties
-3. mvn spring-boot:run, then open http://localhost:8081
+3. mvn spring-boot:run, then open http://localhost:8082
 
 ## Endpoints
 - GET, POST /students
