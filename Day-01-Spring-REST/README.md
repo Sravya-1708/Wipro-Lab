@@ -4,7 +4,7 @@ Student Management app using Spring Boot. Data is kept in an ArrayList.
 
 ## Run
 mvn spring-boot:run
-Open http://localhost:8080
+Open http://localhost:8082
 
 ## Endpoints
 - GET /students
